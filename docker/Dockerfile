@@ -10,7 +10,7 @@ RUN ./gradlew clean build -x test --no-daemon --parallel
 #
 # Run stage
 #
-FROM openjdk:18-jdk AS run
+FROM eclipse-temurin:18-alpine AS run
 WORKDIR /app
 EXPOSE 80
 
